@@ -52,7 +52,7 @@ Designed for those who want their desktop to feel like glowing coals in a fading
 ---
 
 ## What’s Themed
-- **Alacritty** — smoky charcoal backdrop with warm ember accents
+- **Alacritty/Ghostty** — smoky charcoal backdrop with warm ember accents
 - **Hyprland** — ember gradient active borders
 - **Waybar** — subtle warm indicators with gentle glow
 - **Mako** — amber borders on notifications
